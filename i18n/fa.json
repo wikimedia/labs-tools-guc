@@ -22,6 +22,7 @@
 	"form-submit": "جستجو",
 	"ipinfo-globalblock": "بستن سراسری",
 	"ipinfo-globalblocklist": "سیاههٔ بستن دسترسی سراسری",
+	"ipinfo-globalcontribs": "مشارکت‌های حساب موقت",
 	"results-limited": "محدود به $1 نتیجه در هر ویکی.",
 	"results-lag-warning": "این نتایج ممکن است جدیدترین ویرایش‌ها را نشان ندهد. نسخه‌های کپی پایگاه داده برای ابزارها در حال حاضر تأخیر دارد. بنگرید به [https://replag.toolforge\n.org/ Replag]."
 }

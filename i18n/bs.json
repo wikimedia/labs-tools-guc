@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Palapa",
+			"Panasko",
 			"Semina x"
 		]
 	},
@@ -18,6 +19,7 @@
 	"form-submit": "Pretraga",
 	"ipinfo-globalblock": "globalno blokiranje",
 	"ipinfo-globalblocklist": "globalni popis blokova",
+	"ipinfo-globalcontribs": "doprinosi privremenog računa",
 	"results-limited": "Ograničeno na $1 rezultata po wikiju",
-	"results-lag-warning": "Postoji mogućnost da rezultati ne sadržavaju nedavne promjene. Replike baza podataka su trenutno zaostale. Pogledajte na [https://tools.wmflabs.org/replag/ Replag]."
+	"results-lag-warning": "Rezultati možda ne sadrže najnovije izmjene. Baze podataka koje služe kao replike Wikija u okviru usluga u oblaku trenutno kasne. Pogledajte [https://replag.toolforge.org/ Replag]."
 }

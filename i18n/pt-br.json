@@ -3,6 +3,7 @@
 		"authors": [
 			"Eduardo Addad de Oliveira",
 			"Eduardoaddad",
+			"Felipe L. Ewald",
 			"Re demz",
 			"YuriNikolai"
 		]
@@ -20,6 +21,7 @@
 	"form-submit": "Pesquisar",
 	"ipinfo-globalblock": "bloquear globalmente",
 	"ipinfo-globalblocklist": "lista de bloqueios globais",
+	"ipinfo-globalcontribs": "contribuições da conta temporária",
 	"results-limited": "Limitado a $1 resultados por wiki.",
 	"results-lag-warning": "Os resultados podem estar ausentes nas edições mais recentes. As replicas das bases de dados de Cloud Services estão atrasadas. Veja [https://replag.toolforge.org/ Replag]"
 }

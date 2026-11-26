@@ -1,6 +1,7 @@
 {
 	"@metadata": {
 		"authors": [
+			"AF1011",
 			"Daud I.F. Argana",
 			"Hidayatsrf",
 			"NFarras",
@@ -22,6 +23,7 @@
 	"form-submit": "Cari",
 	"ipinfo-globalblock": "blokir secara global",
 	"ipinfo-globalblocklist": "daftar blokir global",
+	"ipinfo-globalcontribs": "kontribusi akun sementara",
 	"results-limited": "Dibatasi hingga $1 hasil per wiki.",
 	"results-lag-warning": "Hasil pencarian suntingan terbaru mungkin tidak tersedia. Replika basis data  Cloud Services wiki saat ini sedang macet. Lihat [https://tools.wmflabs.org/replag/ Replag]."
 }
